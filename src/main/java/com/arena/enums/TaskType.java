@@ -1,0 +1,7 @@
+package com.arena.enums;
+
+public enum TaskType {
+    CODING, LOGICAL, MCQ, SCENARIO, GAME,
+    REASONING, QA, SUMMARIZATION, CLASSIFICATION,
+    TRANSLATION, CREATIVE, MATH
+}

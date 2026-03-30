@@ -1,0 +1,9 @@
+com\arena\model\SystemPrompt.class
+com\arena\enums\FineTuningStatus.class
+com\arena\enums\AgentType.class
+com\arena\enums\TaskType.class
+com\arena\model\Agent.class
+com\arena\model\Task.class
+com\arena\enums\EvaluationStatus.class
+com\arena\model\EvaluationSession.class
+com\arena\model\FineTuningJob.class
